@@ -1,12 +1,11 @@
 package org.example;
 
-import java.util.HashMap;
 import java.util.Map;
 // JAVA COLLECTIONS [LIST] [SET] AND [MAP]
-public class ClassM_Map {
+public class HashMap {
     public static void main(String[] args) {
 //        CREATING A MAP OBJECT
-        Map<Integer, String> names = new HashMap<>();
+        java.util.HashMap<Integer, String> names = new java.util.HashMap<>();
 
 //       USING [PUT] ELEMENTS TO THE ADD TO MAP
         names.put(1, "Kunle");

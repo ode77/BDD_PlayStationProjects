@@ -1,12 +1,10 @@
 package org.example;
 
-import java.util.ArrayList;
-import java.util.List;
-
-public class ClassK_List {
+public class ArrayList {
     public static void main(String[] args) {
 //        CREATING A LIST OBJECT
-        List<String> names = new ArrayList<>();
+        ArrayList<String> names = new ArrayList<>();
+        java.util.ArrayList<String> Car = new java.util.ArrayList<>();
 
 //       USING [ADD] ELEMENTS TO THE LIST
         names.add("Tolu");

@@ -1,11 +1,10 @@
 package org.example;
 
-import java.util.HashSet;
 import java.util.Set;
 
-public class ClassL_Set {
+public class HashSet {
     public static void main(String[] args) {
-//        CREATING A SET OBJECT
+//        CREATING A SET OBJECT [RETURN ONLY UNIQUES VALUES]
         Set<String> names = new HashSet<>();
 
 //       USING [ADD] ELEMENTS TO THE LIST
